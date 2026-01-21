@@ -1,0 +1,19 @@
+.error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 2rem;
+  min-height: 200px;
+}
+
+.errorText {
+  font-size: 1.25rem;
+  color: #e74c3c;
+  text-align: center;
+  margin: 0;
+  padding: 1.5rem 2rem;
+  background-color: #fee;
+  border: 2px solid #e74c3c;
+  border-radius: 8px;
+}
+
